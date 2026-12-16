@@ -16,6 +16,7 @@ A backend for running events end to end: JWT login with email and SMS OTP, role-
 
 | Project | What it does |
 |---|---|
+| [Thirteen Seals](https://github.com/RUPESH-KUMAR01/thirteen-seals) | 3D browser action-adventure with thirteen shrine trials, made for OpenGame Game Jam #1 |
 | [Sherlog](https://github.com/RUPESH-KUMAR01/sherlog) | Claude builds an investigation dashboard for each New Relic issue, with NRQL behind every chart |
 | [Two-way DB sync](https://github.com/RUPESH-KUMAR01/two-way-DB-sync) | Postgres → Debezium → Kafka → Stripe, with webhooks syncing back |
 | [AlgoArena](https://github.com/RUPESH-KUMAR01/AlgoArena) | Shared interview coding rooms, CRDTs merging live edits |
@@ -28,7 +29,7 @@ A backend for running events end to end: JWT login with email and SMS OTP, role-
 
 ### Tech I use
 
-`Java` `Python` `TypeScript` `C++` · `Dropwizard` `Temporal` `FastAPI` `Node.js` · `PostgreSQL` `Kafka` `MongoDB` · `React` `Next.js`
+`Java` `Python` `TypeScript` `C++` · `Dropwizard` `Temporal` `FastAPI` `Node.js` · `PostgreSQL` `Kafka` `MongoDB` · `React` `Next.js` `Three.js`
 
 ### Find me
 
